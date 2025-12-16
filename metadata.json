@@ -1,0 +1,5 @@
+{
+  "name": "AstraCV",
+  "description": "A futuristic AI-powered resume builder that helps you craft the perfect CV using Google Gemini to enhance descriptions, generate summaries, and suggest skills.",
+  "requestFramePermissions": []
+}
